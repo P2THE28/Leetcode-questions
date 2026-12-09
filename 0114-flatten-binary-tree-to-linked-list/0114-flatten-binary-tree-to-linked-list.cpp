@@ -19,9 +19,7 @@ public:
         return temp ; 
     }
     void flatten(TreeNode* root) {
-        if(root==NULL) return ;
-        
-        if(root->left == NULL && root->right == NULL){
+        if(root==NULL ||(root->left == NULL && root->right == NULL)){
             return;
         }
         if(root->left != NULL){
