@@ -12,12 +12,12 @@
 class Solution {
 public:
     int minval = INT_MAX ;
-    int last_num=-1 ; 
+    TreeNode* last_num= NULL ; 
     void inorder(TreeNode* root){
         if(root==NULL) return ; 
         inorder(root->left) ; 
-        if(last_num!=-1) minval = min(minval , root->val - last_num) ; 
-        last_num = root->val ; 
+        if(last_num!= NULL) minval = min(minval , root->val - last_num->val) ; 
+        last_num = root ; 
         inorder(root->right) ;
     }
     int minDiffInBST(TreeNode* root) {
