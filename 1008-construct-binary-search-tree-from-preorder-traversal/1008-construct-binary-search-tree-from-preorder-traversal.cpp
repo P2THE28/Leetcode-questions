@@ -21,6 +21,7 @@ public:
     TreeNode* buildBST(vector<int> & preorder , int &id ,  vector<int> & inorder,  int st , int end ){
         if(st>end) return NULL ; 
         int idx = search_idx(inorder,preorder[id],st , end) ;
+        if(idx==-1) return NULL ; 
         TreeNode* newNode = new TreeNode(preorder[id]) ;
         id++;
         if(id<preorder.size()){
