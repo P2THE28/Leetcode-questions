@@ -13,8 +13,7 @@ class Solution {
 public:
 // brute force 
     TreeNode* build(TreeNode* root , int key){
-        if(root==NULL) return new TreeNode(key) ; 
-        TreeNode* newNode = new TreeNode(key) ; 
+        if(root==NULL) return new TreeNode(key) ;  
         if(root->val > key ) root->left = build(root->left , key ) ; 
         if(root->val < key ) root->right= build(root->right , key) ; 
         return root ;   
