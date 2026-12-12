@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/P2THE28/Leetcode-questions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/P2THE28/Leetcode-questions/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/P2THE28/Leetcode-questions/tree/master/0946-validate-stack-sequences) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1248-count-number-of-nice-subarrays](https://github.com/P2THE28/Leetcode-questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1943-describe-the-painting](https://github.com/P2THE28/Leetcode-questions/tree/master/1943-describe-the-painting) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/P2THE28/Leetcode-questions/tree/master/3162-find-the-number-of-good-pairs-i) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/P2THE28/Leetcode-questions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/P2THE28/Leetcode-questions/tree/master/0901-online-stock-span) |
 | [0946-validate-stack-sequences](https://github.com/P2THE28/Leetcode-questions/tree/master/0946-validate-stack-sequences) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/P2THE28/Leetcode-questions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/P2THE28/Leetcode-questions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/P2THE28/Leetcode-questions/tree/master/0901-online-stock-span) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Design
 |  |
 | ------- |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/P2THE28/Leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -378,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/P2THE28/Leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## String Matching
 |  |
@@ -421,4 +426,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/P2THE28/Leetcode-questions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/P2THE28/Leetcode-questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/P2THE28/Leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/P2THE28/Leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 <!---LeetCode Topics End-->
