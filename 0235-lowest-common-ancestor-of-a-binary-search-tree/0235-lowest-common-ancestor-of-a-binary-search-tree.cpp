@@ -15,21 +15,11 @@ public:
         if(root== p || root==q) return root ; 
 
         if((p->val < root->val )&& (q ->val < root->val) ){
-            TreeNode* left = lowestCommonAncestor(root->left , p , q) ; 
-            if(left!=NULL) return left ; 
+            return lowestCommonAncestor(root->left , p , q) ;  
         }else if ((p->val > root->val) && (q ->val > root->val)){
-            TreeNode* right = lowestCommonAncestor(root->right , p , q) ; 
-            if(right!=NULL) return right ; 
+            return lowestCommonAncestor(root->right , p , q) ; 
         }else {
-            TreeNode* left = lowestCommonAncestor(root->left , p , q) ; 
-            TreeNode* right = lowestCommonAncestor(root->right , p , q) ; 
-            if(left==NULL){
-                return right ; 
-            }else if (right==NULL){
-                return left ; 
-            }else {
-                return root ; 
-            }
+            return root ; 
         }
         return NULL ; 
     }
