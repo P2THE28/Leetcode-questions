@@ -14,10 +14,10 @@ public:
         if(root==NULL) return NULL ; 
         if(root== p || root==q) return root ; 
 
-        if(p->val < root->val && q ->val < root->val ){
+        if((p->val < root->val )&& (q ->val < root->val) ){
             TreeNode* left = lowestCommonAncestor(root->left , p , q) ; 
             if(left!=NULL) return left ; 
-        }else if (p->val < root->val && q ->val < root->val){
+        }else if ((p->val > root->val) && (q ->val > root->val)){
             TreeNode* right = lowestCommonAncestor(root->right , p , q) ; 
             if(right!=NULL) return right ; 
         }else {
