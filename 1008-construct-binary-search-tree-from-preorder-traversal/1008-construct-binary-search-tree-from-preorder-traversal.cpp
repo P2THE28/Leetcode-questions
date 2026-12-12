@@ -11,19 +11,17 @@
  */
 class Solution {
 public:
-// brute force 
-    TreeNode* build(TreeNode* root , int key){
-        if(root==NULL) return new TreeNode(key) ;  
-        if(root->val > key ) root->left = build(root->left , key ) ; 
-        if(root->val < key ) root->right= build(root->right , key) ; 
-        return root ;   
+    //bound approach 
+    TreeNode* build(vector<int>& preorder , int& idx , int Ubound){
+        if(idx>= preorder.size() || preorder[idx] > Ubound) return NULL ; 
+        TreeNode* newNode = new TreeNode(preorder[idx]) ; 
+        idx++;
+        newNode->left = build(preorder,idx , newNode->val) ; 
+        newNode->right = build(preorder,idx , Ubound) ; 
+        return newNode ; 
     }
-
     TreeNode* bstFromPreorder(vector<int>& preorder) {
-        TreeNode* root = NULL ; 
-        for(int i : preorder){
-            root=build(root,i) ; 
-        }
-        return root ; 
+        int idx = 0 ; 
+        return build(preorder,idx,INT_MAX) ; 
     }
 };
