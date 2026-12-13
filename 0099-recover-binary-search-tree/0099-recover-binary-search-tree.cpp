@@ -12,11 +12,6 @@
  */
 class Solution {
 public:
-    TreeNode* IP(TreeNode* root) {
-        TreeNode* temp = root->left;
-        
-        return temp;
-    }
     void recoverTree(TreeNode* root) {
         TreeNode* pre = NULL;
         TreeNode* first = NULL;
