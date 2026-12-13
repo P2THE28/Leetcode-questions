@@ -6,54 +6,57 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left),
+ * right(right) {}
  * };
  */
 class Solution {
 public:
-    TreeNode* IP(TreeNode* root){
-        TreeNode* temp = root->left ; 
-        while(temp->right!=NULL && temp->right != root) {
-            temp=temp->right ; 
-        }
-        return temp ; 
+    TreeNode* IP(TreeNode* root) {
+        TreeNode* temp = root->left;
+        
+        return temp;
     }
     void recoverTree(TreeNode* root) {
         TreeNode* pre = NULL;
         TreeNode* first = NULL;
         TreeNode* second = NULL;
 
-        TreeNode* curr = root ; 
+        TreeNode* curr = root;
 
-        while(curr!=NULL){
-            if(curr->left==NULL){
-                if(pre!=NULL && pre->val > curr->val ){
-                    if(first==NULL) first = pre ; 
-                    second  = curr ; 
+        while (curr != NULL) {
+            if (curr->left == NULL) {
+                if (pre != NULL && pre->val > curr->val) {
+                    if (first == NULL)
+                        first = pre;
+                    second = curr;
                 }
-                pre = curr ; 
-                curr=curr->right ; 
-            }else{
-                TreeNode* ip = IP(curr) ; 
-                if(ip->right==NULL){
-                    ip->right = curr ; 
-                    curr=curr->left ; 
-                }else{
-                    ip->right = NULL ;
-                    if(pre != NULL && pre->val > curr->val ){
-                        if(first==NULL) first = pre ; 
-                        second  = curr ; 
+                pre = curr;
+                curr = curr->right;
+            } else {
+                TreeNode* ip = curr->left ;
+                while (ip->right != NULL && ip->right != curr) ip = ip->right;
+
+                if (ip->right == NULL) {
+                    ip->right = curr;
+                    curr = curr->left;
+                } else {
+                    ip->right = NULL;
+                    if (pre != NULL && pre->val > curr->val) {
+                        if (first == NULL)
+                            first = pre;
+                        second = curr;
                     }
-                    pre = curr ; 
-                    curr=curr->right ;
+                    pre = curr;
+                    curr = curr->right;
                 }
             }
         }
 
-        int temp = first->val ; 
-        first->val = second->val ; 
-        second->val = temp ; 
+        int temp = first->val;
+        first->val = second->val;
+        second->val = temp;
 
-        return ; 
+        return;
     }
 };
