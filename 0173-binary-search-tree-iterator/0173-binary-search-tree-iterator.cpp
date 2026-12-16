@@ -11,29 +11,29 @@
  */
 class BSTIterator {
 public:
-    vector<int> arr ; 
-    int idx = 0 ; 
-    int sz = 0 ; 
-    void inorder(TreeNode* root){
-        if(root==NULL) return ; 
-        inorder(root->left) ; 
-        arr.push_back(root->val) ;
-        inorder(root->right) ; 
-        return ; 
+    stack<TreeNode*> st ; 
+
+    void leftNodes(TreeNode* root){
+        while(root!=NULL){
+            st.push(root) ; 
+            root=root->left ; 
+        }
     }
 
     BSTIterator(TreeNode* root) {
-        inorder(root) ; 
-        sz=arr.size() ; 
+        leftNodes(root); 
     }
     
     int next() {
-        return arr[idx++] ; 
+        TreeNode* data = st.top() ; 
+        st.pop() ; 
+        leftNodes(data->right) ; 
+        return data->val  ; 
+        
     }
     
     bool hasNext() {
-        if(idx<sz) return true ; 
-        return false ; 
+        return !st.empty() ; 
     }
 };
 
