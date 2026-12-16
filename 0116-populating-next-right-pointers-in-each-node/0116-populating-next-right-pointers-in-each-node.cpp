@@ -20,10 +20,11 @@ class Solution {
 public:
     
     Node* connect(Node* root) {
+        if(root==NULL)  return root ; 
         Node* pre = NULL ; 
         queue<Node*> level ; 
         level.push(root) ; 
-        if(root!=NULL) level.push(NULL) ; 
+        level.push(NULL) ; 
         while(!level.empty()){
             Node* curr = level.front() ; 
             level.pop() ;
