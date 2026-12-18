@@ -1,16 +1,17 @@
 class Solution {
 public:
-    unordered_map<int,int> dp ; 
+    unordered_map<int, int> dp;
     int climbStairs(int n) {
-        if(n==1 || n==2) return n ; 
-
-        auto it = dp.find(n) ; 
-        if(it!=dp.end()) return it->second ; 
-
-        int way1 = climbStairs(n-1) ; 
-        int way2 = climbStairs(n-2) ; 
-        int totalway = way1 + way2 ; 
-        dp[n] = totalway ; 
-        return totalway ; 
+        int prepre = 0 ; 
+        int pre = 1 ; 
+        int curr = pre + prepre ; 
+        int c = 1 ; 
+        while(c<n){
+            prepre = pre ;
+            pre = curr  ;
+            curr = pre + prepre ; 
+            c++;
+        }
+        return curr ; 
     }
 };
