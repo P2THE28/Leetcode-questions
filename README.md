@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/P2THE28/Leetcode-questions/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/P2THE28/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/P2THE28/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/P2THE28/Leetcode-questions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/P2THE28/Leetcode-questions/tree/master/0509-fibonacci-number) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/P2THE28/Leetcode-questions/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/P2THE28/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/P2THE28/Leetcode-questions/tree/master/0131-palindrome-partitioning) |
 | [0509-fibonacci-number](https://github.com/P2THE28/Leetcode-questions/tree/master/0509-fibonacci-number) |
 ## Queue
@@ -461,5 +463,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/P2THE28/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/P2THE28/Leetcode-questions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
